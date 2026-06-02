@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Living in Seabrook Island: Your Complete Guide to Charleston's Premier Island Community | Larissa Overbey</title>
+    <meta name="description" content="Discover what makes Seabrook Island special - from luxury oceanfront homes to world-class amenities. Complete neighborhood guide from local realtor Larissa Overbey.">
+    <meta name="author" content="Larissa Overbey">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>:root {
+    --color-cream: #F5F0EB;
+    --color-sand: #E8E0D5;
+    --color-warm-gray: #9B9088;
+    --color-driftwood: #7A6E64;
+    --color-deep-earth: #3D3530;
+    --color-ink: #1A1614;
+    --color-ocean: #4A6B7A;
+    --color-gold: #B8956A;
+    --color-gold-light: #D4B896;
+    --color-white: #FDFCFA;
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Source Sans 3', 'Segoe UI', sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+    font-family: var(--font-body);
+    color: var(--color-deep-earth);
+    background-color: var(--color-cream);
+    line-height: 1.7;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; height: auto; display: block; }
+
+nav {
+    position: fixed; top: 0; width: 100%; z-index: 100;
+    background: rgba(253, 252, 250, 0.92);
+    backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(184, 149, 106, 0.15);
+    transition: all 0.4s ease;
+}
+nav.scrolled { box-shadow: 0 4px 30px rgba(26, 22, 20, 0.06); }
+.nav-inner { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+.nav-brand { font-family: var(--font-display); font-size: 1.4rem; font-weight: 600; color: var(--color-ink); letter-spacing: 0.02em; }
+.nav-brand span { color: var(--color-gold); font-weight: 400; }
+.nav-links { display: flex; list-style: none; gap: 2.5rem; align-items: center; }
+.nav-links a { font-size: 0.82rem; font-weight: 500; color: var(--color-driftwood); text-transform: uppercase; letter-spacing: 0.12em; transition: color 0.3s ease; }
+.nav-links a:hover { color: var(--color-ink); }
+.nav-cta { background: var(--color-deep-earth) !important; color: var(--color-cream) !important; padding: 0.6rem 1.4rem; border-radius: 2px; }
+.nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 0.5rem; }
+.nav-toggle span { display: block; width: 24px; height: 2px; background: var(--color-ink); margin: 5px 0; transition: 0.3s; }
+
+.article-header {
+    padding: 10rem 2rem 3rem;
+    background: linear-gradient(165deg, var(--color-cream) 0%, var(--color-sand) 50%, #DDD5C8 100%);
+    position: relative;
+}
+.article-header::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--color-gold-light), transparent);
+}
+.article-header-inner { max-width: 760px; margin: 0 auto; }
+.article-header .meta-line { font-size: 0.78rem; color: var(--color-warm-gray); margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem; }
+.article-header h1 { font-family: var(--font-display); font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 400; line-height: 1.2; color: var(--color-ink); }
+.blog-card-category { font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: var(--color-ocean); background: rgba(74, 107, 122, 0.08); padding: 0.25rem 0.7rem; border-radius: 2px; }
+
+.article-body { max-width: 760px; margin: 0 auto; padding: 3rem 2rem 5rem; }
+.article-body p { margin-bottom: 1.5rem; font-size: 1.05rem; color: var(--color-deep-earth); line-height: 1.8; }
+.article-body h2 { font-family: var(--font-display); font-size: 1.8rem; font-weight: 500; color: var(--color-ink); margin: 2.5rem 0 1rem; }
+.article-body h3 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 500; color: var(--color-ink); margin: 2rem 0 0.8rem; }
+.article-body ul, .article-body ol { margin: 0 0 1.5rem 1.5rem; color: var(--color-deep-earth); }
+.article-body li { margin-bottom: 0.5rem; font-size: 1.02rem; }
+.article-body blockquote {
+    border-left: 3px solid var(--color-gold);
+    padding: 1rem 1.5rem; margin: 1.5rem 0;
+    font-family: var(--font-display); font-size: 1.15rem; font-style: italic;
+    color: var(--color-driftwood); background: var(--color-cream);
+    border-radius: 0 4px 4px 0;
+}
+.article-body a { color: var(--color-ocean); text-decoration: underline; }
+
+footer { background: var(--color-ink); color: rgba(245, 240, 235, 0.5); padding: 3rem 2rem; text-align: center; }
+.footer-brand { font-family: var(--font-display); font-size: 1.2rem; font-weight: 500; color: var(--color-cream); margin-bottom: 0.5rem; }
+footer p { font-size: 0.82rem; line-height: 1.8; }
+.footer-links { display: flex; justify-content: center; gap: 2rem; margin-top: 1.5rem; flex-wrap: wrap; }
+.footer-links a { font-size: 0.78rem; color: rgba(245, 240, 235, 0.4); text-transform: uppercase; letter-spacing: 0.1em; transition: color 0.3s ease; }
+.footer-links a:hover { color: var(--color-gold-light); }
+
+.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .nav-links.mobile-open {
+        display: flex; flex-direction: column;
+        position: absolute; top: 100%; left: 0; right: 0;
+        background: var(--color-white); padding: 1.5rem 2rem; gap: 1.2rem;
+        border-bottom: 1px solid var(--color-sand);
+        box-shadow: 0 8px 24px rgba(26, 22, 20, 0.08);
+    }
+    .nav-toggle { display: block; }
+    .article-header { padding: 8rem 1.5rem 2.5rem; }
+    .article-body { padding: 2rem 1.5rem 4rem; }
+}</style>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Living in Seabrook Island: Your Complete Guide to Charleston's Premier Island Community",
+        "author": {
+            "@type": "RealEstateAgent",
+            "name": "Larissa Overbey"
+        },
+        "datePublished": "2026-06-02",
+        "publisher": {
+            "@type": "RealEstateAgent",
+            "name": "Larissa Overbey"
+        }
+    }
+    </script>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="../index.html" class="nav-brand">Larissa Overbey <span>|</span> Realtor</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="index.html">Blog</a></li>
+                <li><a href="../contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="article-header">
+        <div class="article-header-inner">
+            <div class="meta-line">
+                <span class="blog-card-category">Market Insights</span>
+                <span>June 2nd 2026</span>
+            </div>
+            <h1>Living in Seabrook Island: Your Complete Guide to Charleston's Premier Island Community</h1>
+        </div>
+    </div>
+
+    <div class="article-body">
+        <p>As someone who helps clients navigate the beautiful coastal communities around Charleston, I'm often asked about Seabrook Island. This barrier island community, located about 30 miles south of downtown Charleston, offers a unique blend of natural beauty, luxury amenities, and relaxed island living that sets it apart from other areas I serve, including Kiawah Island, Sullivan's Island, and Isle of Palms.</p><h2>What Makes Seabrook Island Special?</h2><p>Seabrook Island feels like stepping into a different world. This private, gated community spans 2,200 acres of pristine coastline, maritime forests, and carefully preserved natural habitats. Unlike the more accessible beaches of Sullivan's Island or Isle of Palms, Seabrook maintains an exclusive, resort-like atmosphere year-round.</p><p>The island's character is defined by its commitment to environmental preservation. Nearly half of the property remains undeveloped, creating a sanctuary for local wildlife including loggerhead sea turtles, white-tailed deer, and countless bird species. The community has worked hard to balance luxury living with environmental stewardship, and it shows in every detail.</p><p>What I love most about Seabrook Island is how it manages to feel both sophisticated and completely relaxed. You might spend your morning playing golf on one of two championship courses, then end your day watching dolphins from your deck with a glass of wine. It's that perfect combination of activity and tranquility that makes island living so appealing.</p><h2>Who Should Consider Living in Seabrook Island?</h2><p>Seabrook Island attracts a particular type of buyer. Many of my clients here are successful professionals and retirees who want a primary or secondary home that feels like a permanent vacation. The community draws people who appreciate golf, tennis, and water activities, but also value privacy and natural beauty.</p><p>Families love Seabrook for its safe, car-light environment where children can bike freely and explore nature. The island's many amenities mean there's always something to do, from beach activities to organized events at the Ocean House.</p><p>Retirees find Seabrook particularly appealing because it offers both an active lifestyle and a peaceful retreat. The community has a strong social fabric with clubs, volunteer opportunities, and regular events that make it easy to connect with neighbors who share similar interests and values.</p><h2>What Types of Homes Are Available in Seabrook Island?</h2><p>The housing stock in Seabrook Island ranges from luxury condominiums to sprawling oceanfront estates. You'll find everything from marsh-view villas starting around <strong>[INSERT STARTING VILLA PRICE RANGE]</strong> to spectacular beachfront homes that can reach <strong>[INSERT HIGH-END OCEANFRONT PRICE RANGE]</strong>.</p><p>Many properties feature traditional Lowcountry architecture with deep porches, cypress siding, and metal roofs designed to withstand coastal weather. Golf course homes offer manicured views and easy access to both the Crooked Oaks and Ocean Winds courses, while oceanfront properties provide direct beach access and stunning sunrise views.</p><p>The villa communities are particularly popular, offering luxury living with minimal maintenance responsibilities. These range from two-bedroom units perfect for a coastal getaway to four-bedroom homes suitable for full-time residence or large family gatherings.</p><h2>Seabrook Island's Location and Amenities</h2><p>One of Seabrook's greatest strengths is its proximity to Charleston while maintaining complete privacy. The drive to historic downtown Charleston takes about 45 minutes, making it possible to enjoy city dining, shopping, and cultural events while living in a resort environment.</p><p>On the island itself, the amenities are impressive. The Beach Club and Ocean House serve as community gathering spots with dining, fitness facilities, and event spaces. Both golf courses are beautifully maintained and offer different playing experiences, while the tennis center hosts everything from casual games to tournaments.</p><p>For dining and shopping, nearby Kiawah Island offers additional upscale options, while the charming town of Charleston provides unlimited cultural and culinary experiences. The island's location also makes it easy to explore other coastal communities I work in, like Sullivan's Island and Isle of Palms, each offering their own unique character.</p><p>As an independent realtor serving these distinctive coastal communities, I've seen how each island offers something different. Seabrook Island stands out for clients who want the ultimate in privacy, luxury amenities, and natural beauty all in one place.</p><h2>About the Author</h2><p>Larissa Overbey is an independent real estate agent specializing in luxury coastal properties throughout the Charleston area, including Seabrook Island, Kiawah Island, Sullivan's Island, and Isle of Palms. She focuses on helping buyers and sellers navigate the unique characteristics of each island community to find the perfect match for their lifestyle and goals.</p><p>Thinking about making Seabrook Island your home? I'd love to show you around and help you understand what makes each area of the island special. Feel free to reach out with any questions about island living or the current market.</p>
+    </div>
+
+    <footer>
+        <div class="footer-brand">Larissa Overbey | Notable Internal Test</div>
+        <p>Equal Housing Opportunity</p>
+        <p style="margin-top:4px;font-style:italic;font-size:0.8rem;">Content on this site is created with AI assistance and reviewed by Larissa Overbey.</p>
+        <div class="footer-links">
+            <a href="../index.html">Home</a>
+            <a href="../about.html">About</a>
+            <a href="index.html">Blog</a>
+            <a href="../contact.html">Contact</a>
+            <a href="https://withnotable.ai">Powered by withNotable</a>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll-triggered fade-in
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Nav scroll state
+        window.addEventListener('scroll', () => {
+            document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Hamburger menu
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        if (navToggle && navLinks) {
+            navToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('mobile-open');
+                navToggle.classList.toggle('active');
+            });
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('mobile-open');
+                    navToggle.classList.remove('active');
+                });
+            });
+        }
+    </script>
+</body>
+</html>
